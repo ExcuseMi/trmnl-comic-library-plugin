@@ -1,5 +1,5 @@
-report_date: '2026-11-29 04:26:09'
-total_failed: 58
+report_date: '2026-11-30 04:57:04'
+total_failed: 57
 failed_feeds:
 - name: Art by Moga
   url: https://comiccaster.xyz/rss/artbymoga
@@ -274,11 +274,6 @@ failed_feeds:
 - name: ViewsAfrica
   url: https://comiccaster.xyz/rss/viewsafrica
   error: HTTP 404
-  feed_type: null
-  status: needs_investigation
-- name: Questionable Content
-  url: https://questionablecontent.net/QCRSS.xml
-  error: Unknown feed type
   feed_type: null
   status: needs_investigation
 - name: Gunnerkrigg Court
