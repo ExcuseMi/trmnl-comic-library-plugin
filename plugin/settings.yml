@@ -33,7 +33,7 @@ custom_fields:
 - keyname: about
   name: About This Plugin
   field_type: author_bio
-  description: 'Access an daily updated collection of 589 comic RSS / Atom feeds and enjoy fresh content every day.<br /><a href=''https://excusemi.github.io/trmnl-comic-library-plugin/''>Click here to see all supported comics!</a><br />Features: <br />● Displays the most recent comic or a random comic <br />● Supports multiple RSS / Atom sources <br />● Add your own RSS / Atom feeds <br />● Frequently updated to keep all RSS / Atom sources valid and up to date'
+  description: 'Access an daily updated collection of 588 comic RSS / Atom feeds and enjoy fresh content every day.<br /><a href=''https://excusemi.github.io/trmnl-comic-library-plugin/''>Click here to see all supported comics!</a><br />Features: <br />● Displays the most recent comic or a random comic <br />● Supports multiple RSS / Atom sources <br />● Add your own RSS / Atom feeds <br />● Frequently updated to keep all RSS / Atom sources valid and up to date'
   github_url: https://github.com/ExcuseMi/trmnl-comic-library-plugin
   learn_more_url: https://excusemi.github.io/trmnl-comic-library-plugin
   category: comics
@@ -518,7 +518,7 @@ custom_fields:
   - Zits: https://comiccaster.xyz/rss/zits
 - keyname: comics_other_languages
   field_type: select
-  name: 'Comics in other languages: 54'
+  name: 'Comics in other languages: 53'
   multiple: true
   help_text: Use ⌘+click (Mac) or ctrl+click (Windows) to select multiple items. Use Shift+click to select a whole range at once.
   optional: true
@@ -537,7 +537,6 @@ custom_fields:
   - Don Brutus by Chip Sansom: https://comiccaster.xyz/rss/don-brutus
   - FoxTrot en Español by Bill Amend: https://comiccaster.xyz/rss/foxtrotespanol
   - Fred Basset en Español by Alex Graham: https://comiccaster.xyz/rss/fredbassetespanol
-  - Garfield en Español by Jim Davis: https://comiccaster.xyz/rss/garfieldespanol
   - Ginger Meggs en Español by Jason Chatfield: https://comiccaster.xyz/rss/gingermeggs-espanol
   - Goomer (Spanish): https://comiccaster.xyz/rss/goomer-spanish
   - Hagar The Horrible (Spanish): https://comiccaster.xyz/rss/olafo
