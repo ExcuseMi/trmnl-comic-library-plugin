@@ -1,5 +1,5 @@
-report_date: '2026-12-16 10:30:42'
-total_failed: 60
+report_date: '2026-12-17 03:49:03'
+total_failed: 57
 failed_feeds:
 - name: Art by Moga
   url: https://comiccaster.xyz/rss/artbymoga
@@ -251,19 +251,9 @@ failed_feeds:
   error: No valid image found
   feed_type: rss
   status: needs_investigation
-- name: Mike Luckovich
-  url: https://comiccaster.xyz/rss/mikeluckovich
-  error: 'Request failed: This operation was aborted'
-  feed_type: null
-  status: needs_investigation
 - name: Pat Oliphant
   url: https://comiccaster.xyz/rss/patoliphant
   error: HTTP 404
-  feed_type: null
-  status: needs_investigation
-- name: Pedro X. Molina
-  url: https://comiccaster.xyz/rss/pedroxmolina
-  error: 'Request failed: This operation was aborted'
   feed_type: null
   status: needs_investigation
 - name: Rebecca Hendin
@@ -290,11 +280,6 @@ failed_feeds:
   url: https://www.gunnerkrigg.com/rss.xml
   error: No valid image found
   feed_type: rss
-  status: needs_investigation
-- name: Sarah's Scribbles
-  url: https://sarahcandersen.com/rss
-  error: HTTP 502
-  feed_type: null
   status: needs_investigation
 - name: Work Chronicles
   url: https://workchronicles.substack.com/feed

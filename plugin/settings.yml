@@ -33,14 +33,14 @@ custom_fields:
 - keyname: about
   name: About This Plugin
   field_type: author_bio
-  description: 'Access an daily updated collection of 586 comic RSS / Atom feeds and enjoy fresh content every day.<br /><a href=''https://excusemi.github.io/trmnl-comic-library-plugin/''>Click here to see all supported comics!</a><br />Features: <br />● Displays the most recent comic or a random comic <br />● Supports multiple RSS / Atom sources <br />● Add your own RSS / Atom feeds <br />● Frequently updated to keep all RSS / Atom sources valid and up to date'
+  description: 'Access an daily updated collection of 589 comic RSS / Atom feeds and enjoy fresh content every day.<br /><a href=''https://excusemi.github.io/trmnl-comic-library-plugin/''>Click here to see all supported comics!</a><br />Features: <br />● Displays the most recent comic or a random comic <br />● Supports multiple RSS / Atom sources <br />● Add your own RSS / Atom feeds <br />● Frequently updated to keep all RSS / Atom sources valid and up to date'
   github_url: https://github.com/ExcuseMi/trmnl-comic-library-plugin
   learn_more_url: https://excusemi.github.io/trmnl-comic-library-plugin
   category: comics
   help_text: TRMNL X Ready
 - keyname: comics
   field_type: select
-  name: 'Comics: 469'
+  name: 'Comics: 470'
   multiple: true
   indexable: true
   help_text: Use ⌘+click (Mac) or ctrl+click (Windows) to select multiple items. Use Shift+click to select a whole range at once.
@@ -394,6 +394,7 @@ custom_fields:
   - Sales: https://comiccaster.xyz/rss/sales
   - Sally Forth: https://comiccaster.xyz/rss/sally-forth
   - Sam And Silo: https://comiccaster.xyz/rss/sam-and-silo
+  - Sarah's Scribbles by Sarah Andersen: https://sarahcandersen.com/rss
   - Saturday Morning Breakfast Cereal by Zach Weinersmith: https://www.smbc-comics.com/comic/rss
   - Savage Chickens by Doug Savage: https://comiccaster.xyz/rss/savage-chickens
   - Scary Gary by Mark Buford: https://comiccaster.xyz/rss/scarygary
@@ -578,7 +579,7 @@ custom_fields:
   - Ziggy en Español by Tom Wilson & Tom II: https://comiccaster.xyz/rss/ziggyespanol
 - keyname: comics_political
   field_type: select
-  name: 'Political Comics: 63'
+  name: 'Political Comics: 65'
   multiple: true
   help_text: Use ⌘+click (Mac) or ctrl+click (Windows) to select multiple items. Use Shift+click to select a whole range at once.
   optional: true
@@ -623,9 +624,11 @@ custom_fields:
   - Michael Ramirez: https://comiccaster.xyz/rss/michaelramirez
   - Mike Beckom: https://comiccaster.xyz/rss/mike-beckom
   - Mike Lester: https://comiccaster.xyz/rss/mike-lester
+  - Mike Luckovich: https://comiccaster.xyz/rss/mikeluckovich
   - Mike Shelton: https://comiccaster.xyz/rss/mike-shelton
   - Mike Smith: https://comiccaster.xyz/rss/mike-smith
   - Nick Anderson: https://comiccaster.xyz/rss/nickanderson
+  - Pedro X. Molina: https://comiccaster.xyz/rss/pedroxmolina
   - Phil Hands: https://comiccaster.xyz/rss/phil-hands
   - Rob Rogers: https://comiccaster.xyz/rss/robrogers
   - Robert Ariail: https://comiccaster.xyz/rss/robert-ariail
