@@ -1,5 +1,5 @@
-report_date: '2026-12-22 04:44:39'
-total_failed: 57
+report_date: '2026-12-23 03:55:49'
+total_failed: 56
 failed_feeds:
 - name: Art by Moga
   url: https://comiccaster.xyz/rss/artbymoga
@@ -265,11 +265,6 @@ failed_feeds:
   url: https://comiccaster.xyz/rss/stevebenson
   error: HTTP 404
   feed_type: null
-  status: needs_investigation
-- name: (th)ink
-  url: https://comiccaster.xyz/rss/think
-  error: Feed contains only generic promotional content
-  feed_type: rss
   status: needs_investigation
 - name: ViewsAfrica
   url: https://comiccaster.xyz/rss/viewsafrica
