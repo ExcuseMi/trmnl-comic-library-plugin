@@ -1,5 +1,5 @@
-report_date: '2026-12-29 05:12:09'
-total_failed: 56
+report_date: '2026-12-30 04:00:55'
+total_failed: 55
 failed_feeds:
 - name: Art by Moga
   url: https://comiccaster.xyz/rss/artbymoga
@@ -275,9 +275,4 @@ failed_feeds:
   url: https://www.gunnerkrigg.com/rss.xml
   error: No valid image found
   feed_type: rss
-  status: needs_investigation
-- name: Work Chronicles
-  url: https://workchronicles.substack.com/feed
-  error: HTTP 403
-  feed_type: null
   status: needs_investigation
